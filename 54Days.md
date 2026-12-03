@@ -4,91 +4,80 @@ title: 54Days
 
 ## Privacy Policy
 
-Ray Cho built the 54Days app as a Free app. This SERVICE is provided by Ray Cho at no cost and is intended for use as is.
+Last updated December 3, 2026. I’m Ray Cho, the developer of 54Days, a rosary prayer app for iOS and iPadOS. This policy covers version 2.0 and related support.
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+I use and share personal information for the purposes below and when required by law.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+### Data on your device
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at 54Days unless otherwise defined in this Privacy Policy.
+54Days stores prayer periods and dates, any titles and intentions you enter, and your reminder and reading preferences on your device. It uses them to show your schedule and history, set reminders, and remember your text size. You can use 54Days without an account.
 
-**Information Collection and Use**
+Prayer records stay in 54Days until you delete them or the app. Delete a prayer period from Prayer Details or swipe it in Calendar history. Your device schedules reminders. Turn them off in 54Days or your device’s notification settings.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+Depending on your device settings, iCloud Backup can include app data. In iCloud settings, you can choose which apps to back up and delete backups. [About iCloud Backup](https://support.apple.com/en-us/108770)
 
-The app does use third party services that may collect information used to identify you.
+### Analytics and diagnostics
 
-Link to privacy policy of third party service providers used by the app
+54Days starts Google’s Firebase services when the app opens. These services receive data over the internet.
 
-- Firebase Analytics (https://firebase.google.com/policies/analytics/)
-- Fabric (https://fabric.io/privacy)
-- Crashlytics (http://try.crashlytics.com/terms/privacy-policy.pdf)
+- **Google Analytics for Firebase** helps me understand app usage. It can receive app interactions, session activity, app and device information, and app instance identifiers. Google can use IP addresses to estimate general location and help secure the service.
+- **Firebase Crashlytics** helps me diagnose crashes. It can receive crash reports, the app’s state when it crashed, device and operating system information, and installation identifiers.
+- **Firebase Performance Monitoring** helps me spot slow or unreliable behavior. It can receive app startup and network timing, device and app information, installation identifiers, and IP addresses to group performance data by country.
 
-**Log Data**
+Firebase’s data processing and security terms require Google to protect customer data for Crashlytics and Performance Monitoring. Google Analytics has separate terms and data-sharing settings. Google may process diagnostic data outside the country where you use 54Days. [Firebase data processing and security terms](https://firebase.google.com/terms/data-processing-terms) · [Google Analytics privacy and safeguards](https://support.google.com/analytics/answer/6004245) · [How Google uses information from apps](https://policies.google.com/technologies/partner-sites)
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+Google starts removing Crashlytics reports and associated identifiers after 90 days. For Performance Monitoring, removal starts after 30 days for events tied to IP addresses. It starts after 60 days for data tied to installations or de-identified data. Google Analytics keeps user-level and event-level data according to the property settings. [Firebase privacy and security](https://firebase.google.com/support/privacy) · [Google Analytics retention](https://support.google.com/analytics/answer/7667196)
 
-**Cookies**
+To stop further collection on a device, delete 54Days from that device. Contact me to ask about data already collected or to request its deletion.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+### Security
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+54Days keeps prayer records in private app storage that iOS and iPadOS restrict other apps from accessing. Google encrypts Firebase data in transit using HTTPS and encrypts stored Crashlytics and Performance Monitoring data. [Apple platform security](https://support.apple.com/en-ie/guide/security-pdf/sec15bfe098e/1/web/1) · [Firebase security](https://firebase.google.com/support/privacy#security_information)
 
-**Service Providers**
+### Links to other sites
 
-I may employ third-party companies and individuals due to the following reasons:
+Linked sites’ privacy policies apply to the information they collect.
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+### Children’s privacy
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+54Days is designed for a general audience. Local law may require a parent or guardian’s consent to process a child’s personal information. If you’re a parent or guardian and believe your child shared personal information through 54Days or a support message, contact me to ask about it or request deletion.
 
-**Security**
+### Support and privacy requests
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+I use your email address and the information you send to respond and follow up. I keep the correspondence as long as I need it to handle your request. Contact me with privacy questions or to exercise applicable rights, such as access, correction, deletion, or withdrawal of consent.
 
-**Links to Other Sites**
+Email [Ray Cho](mailto:raycsh017@gmail.com).
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-
-**Children’s Privacy**
-
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
-
-**Changes to This Privacy Policy**
-
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
-
-**Contact Us**
-
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me.
-
-
+Check this page for privacy policy updates. I’ll post revisions here with an updated date and give additional notice or request consent where required by law.
 
 ## Terms and Conditions
 
-By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. You’re not allowed to copy, or modify the app, any part of the app, or our trademarks in any way. You’re not allowed to attempt to extract the source code of the app, and you also shouldn’t try to translate the app into other languages, or make derivative versions. The app itself, and all the trade marks, copyright, database rights and other intellectual property rights related to it, still belong to Ray Cho.
+Last updated December 3, 2026. These terms apply to your use of 54Days.
 
-Ray Cho is committed to ensuring that the app is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you’re paying for.
+### Using 54Days
 
-The 54Days app stores and processes personal data that you have provided to us, in order to provide my Service. It’s your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone’s security features and it could mean that the 54Days app won’t work properly or at all.
+54Days is free to use. I may change the app or offer paid features. I’ll show any price before you agree to pay.
 
-You should be aware that there are certain things that Ray Cho will not take responsibility for. Certain functions of the app will require the app to have an active internet connection. The connection can be Wi-Fi, or provided by your mobile network provider, but Ray Cho cannot take responsibility for the app not working at full functionality if you don’t have access to Wi-Fi, and you don’t have any of your data allowance left.
+Prayer reading, tracking, and local reminders work offline. Firebase analytics and diagnostics use the internet. Your carrier’s terms and charges, including roaming charges, apply when you use mobile data.
 
-If you’re using the app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third party charges. In using the app, you’re accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you’re using the app, please be aware that we assume that you have received permission from the bill payer for using the app.
+Keep your device and access to 54Days secure. Use the app only when it’s safe to give your device your attention. The [Privacy Policy](#privacy-policy) explains how the app handles your information.
 
-Along the same lines, Ray Cho cannot always take responsibility for the way you use the app i.e. You need to make sure that your device stays charged – if it runs out of battery and you can’t turn it on to avail the Service, Ray Cho cannot accept responsibility.
+### License and content
 
-With respect to Ray Cho’s responsibility for your use of the app, when you’re using the app, it’s important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. Ray Cho accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+The App Store license for your download governs your use of 54Days. It sets the rules for copying, modifying, translating, distributing, or reverse engineering the app. It also determines when the license ends. Apple’s standard license applies by default. Any custom license applies in the countries or regions where the App Store offers it. [Apple’s standard license](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
-At some point, we may wish to update the app. The app is currently available on iOS – the requirements for system(and for any additional systems we decide to extend the availability of the app to) may change, and you’ll need to download the updates if you want to keep using the app. Ray Cho does not promise that it will always update the app so that it is relevant to you and/or works with the iOS version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
+I retain the rights to the app code and branding I created. Separate rights and licenses apply to the credited prayer text and third-party fonts.
 
-**Changes to This Terms and Conditions**
+### Availability, warranties, and liability
 
-I may update our Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Terms and Conditions on this page. These changes are effective immediately after they are posted on this page.
+To the extent permitted by applicable law, 54Days is provided as is and as available. Prayer reminders depend on your device and notification settings and can be delayed or missed.
 
-**Contact Us**
+The applicable App Store license sets warranty terms and any limits on liability for loss or injury, subject to applicable law. You keep all rights and remedies that the law makes mandatory.
 
-If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me.
+### Updates and discontinuation
+
+I may update the app, change its features, or stop distributing or supporting it. Future versions may require newer versions of iOS or iPadOS.
+
+Check this page for updates to these terms. I’ll post revisions here with their effective date and give additional notice or ask you to agree where required by law.
+
+For questions about these terms, email [Ray Cho](mailto:raycsh017@gmail.com).
